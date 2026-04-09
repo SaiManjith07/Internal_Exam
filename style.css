@@ -6,6 +6,8 @@
   --border: #d1d5db;
   --accent: #2563eb;
   --accent-hover: #1d4ed8;
+  --success: #166534;
+  --error: #b91c1c;
 }
 
 * {
@@ -58,17 +60,47 @@ h1 {
   font-weight: 600;
 }
 
-.registration-form input {
+.registration-form input,
+.registration-form select {
   width: 100%;
   padding: 10px 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
   font-size: 0.95rem;
+  background: #fff;
 }
 
-.registration-form input:focus {
+.registration-form input:focus,
+.registration-form select:focus {
   border-color: var(--accent);
   outline: 2px solid rgba(37, 99, 235, 0.15);
+}
+
+.inline-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inline-option input[type="checkbox"] {
+  width: auto;
+}
+
+.inline-option label {
+  font-weight: 500;
+}
+
+.message {
+  min-height: 20px;
+  font-size: 0.9rem;
+}
+
+.message.success {
+  color: var(--success);
+}
+
+.message.error {
+  color: var(--error);
 }
 
 .registration-form button {
